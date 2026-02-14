@@ -15,7 +15,7 @@ EXERCISES = {
     "7": "Hi I am from England I am English and you",
     "8": "This is my English dictionary these are my five markers",
     "9": "My mom is a nurse she works at the hospital and she is thirty seven years old",
-    "10": "My name is Power English Bot I am your IA personal assistant"
+    "10": "My name is Power English Bot I am your AI personal assistant"
 }
 
 # ------------------------------
@@ -153,3 +153,4 @@ def index():
 # ------------------------------
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+
